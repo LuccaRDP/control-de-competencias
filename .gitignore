@@ -1,0 +1,14 @@
+# Dependencias (se vuelven a instalar con npm install)
+node_modules/
+
+# Lo que genera "npm run build"
+dist/
+dist-demo/
+
+# Datos privados: contraseñas y claves. NUNCA se suben a GitHub
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.log
